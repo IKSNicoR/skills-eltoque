@@ -1,0 +1,8 @@
+{
+  "name": "eltoque-video-motor",
+  "private": true,
+  "type": "module",
+  "description": "Motor de render de los videos de investigación de elTOQUE (copia de core/render de Lemo-Opuscar, MIT).",
+  "engines": { "node": ">=20" },
+  "dependencies": { "playwright-core": "1.63.0" }
+}

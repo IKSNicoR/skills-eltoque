@@ -1,0 +1,10 @@
+89 marcas · elTOQUE · «Morir en uniforme»
+
+Datos y off: elTOQUE (reportaje de Marleidy Muñoz). Corte de la base al 28/09/2026.
+Voz: ElevenLabs, modelo eleven_v4, voz «Yenisel» de la biblioteca de voces (acento cubano; voice_id BHLqq06mcM3GS54SV6yo), acelerada un 8 % sin cambiar el tono. Voz generada por IA.
+  Generada con una cuenta en plan gratis: ese plan no permite uso comercial y pide dar crédito a ElevenLabs. Antes de publicar, revisar las condiciones o pasar a un plan pago.
+  Versión anterior (descartada): es-CU-BelkysNeural de Microsoft, vía msedge-tts.
+Imagen: motor de dibujo del estilo Scratch Film, librería Lemo-Opuscar (github.com/lemomo-ai/lemo-opuscar). Criterio de datos: estilo Data Storytelling de la misma librería.
+Movimiento: anclas de curva y gramática de transiciones de text-to-lottie (github.com/diffusionstudio/lottie, MIT).
+Fuentes: Jost (OFL), IBM Plex Mono SemiBold (OFL). Licencias en fonts/.
+Sonido: sintetizado por código (sonido.mjs), sin muestras.

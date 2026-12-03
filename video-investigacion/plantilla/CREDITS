@@ -1,0 +1,8 @@
+<TÍTULO> · elTOQUE
+
+Datos y off: elTOQUE (<fuente, autor, fecha>). Cada dato del off está en FACTS.md con su fuente.
+Voz: ElevenLabs, voz «<nombre>» (voice_id <id>), modelo <modelo>. Voz generada por IA.
+Imagen: dibujo del estilo Scratch Film (Lemo-Opuscar, github.com/lemomo-ai/lemo-opuscar, MIT) sobre el kit de elTOQUE.
+Movimiento: anclas de curva de text-to-lottie (github.com/diffusionstudio/lottie, MIT).
+Fuentes: Jost (OFL), IBM Plex Mono SemiBold (OFL). Licencias en fonts/.
+Sonido: sintetizado por código (sonido.mjs), sin muestras ni derechos de terceros.
