@@ -47,6 +47,8 @@ El skill está hecho para **Claude**. Para **ChatGPT** hay una versión aparte, 
 | La voz | conector de ElevenLabs, automática | a mano: se pega el texto en elevenlabs.io y se baja el MP3 |
 | Probado | sí, es el que hizo «89 marcas» y «Antonio» | no, es una adaptación sin probar |
 
+**Si la persona que lo usa no es técnica:** pasarle [`chatgpt/PEGAR-EN-CODEX.md`](chatgpt/PEGAR-EN-CODEX.md). Tiene un texto para pegar en Codex que baja e instala todo solo.
+
 Los scripts, el motor y las plantillas son los mismos para las dos versiones; viven en `video-investigacion/`. Para usar `AGENTS.md`, cópialo a la raíz de la carpeta donde trabajas.
 
 ## Licencias
