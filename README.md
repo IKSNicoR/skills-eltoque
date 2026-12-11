@@ -1,4 +1,4 @@
-# Skills de elTOQUE para Claude
+# Skills de elTOQUE (Claude, con versión para ChatGPT)
 
 Herramientas de la redacción para usar con Claude (Claude Code o la app de escritorio, pestaña Code). Cada carpeta es un skill: se llama escribiendo `/<nombre>` en la charla.
 
@@ -12,7 +12,7 @@ Herramientas de la redacción para usar con Claude (Claude Code o la app de escr
    - **Node 20 o más:** nodejs.org
    - **ffmpeg:** en Windows, `winget install Gyan.FFmpeg`; en Mac, `brew install ffmpeg`
    - **Git** (en Windows trae `sh`, que también hace falta): git-scm.com
-2. Bajar este repositorio (es privado: hace falta que te den acceso):
+2. Bajar este repositorio:
    ```
    git clone https://github.com/IKSNicoR/skills-eltoque.git
    ```
@@ -33,6 +33,21 @@ Herramientas de la redacción para usar con Claude (Claude Code o la app de escr
 ```
 
 Después del comando va cualquier fuente: un link, un documento de Drive, un video de YouTube o el texto pegado. Claude lee, te propone el texto del off y espera tus cambios antes de hacer el video.
+
+## Dos versiones: Claude y ChatGPT
+
+El skill está hecho para **Claude**. Para **ChatGPT** hay una versión aparte, en la carpeta [`chatgpt/`](chatgpt/). No son iguales: ChatGPT no entiende los skills de Claude.
+
+| | Claude (`video-investigacion/`) | ChatGPT (`chatgpt/`) |
+|---|---|---|
+| Cómo se llama | `/video-investigacion` y listo | no hay comando: se pegan instrucciones o se usa `AGENTS.md` |
+| Archivo principal | `video-investigacion/SKILL.md` | `chatgpt/AGENTS.md` (Codex / agentes) o `chatgpt/INSTRUCCIONES-GPT.md` (chat o GPT personalizado) |
+| Sigue el flujo solo | sí, con sus dos esperas | `AGENTS.md` sí; el chat normal solo escribe el texto |
+| Arma el video | sí | solo con Codex o un agente con Node, ffmpeg y permiso para correr comandos |
+| La voz | conector de ElevenLabs, automática | a mano: se pega el texto en elevenlabs.io y se baja el MP3 |
+| Probado | sí, es el que hizo «89 marcas» y «Antonio» | no, es una adaptación sin probar |
+
+Los scripts, el motor y las plantillas son los mismos para las dos versiones; viven en `video-investigacion/`. Para usar `AGENTS.md`, cópialo a la raíz de la carpeta donde trabajas.
 
 ## Licencias
 
